@@ -1,6 +1,6 @@
 # Book Publish Forge
 
-A modular, ethical, all-in-one Linux desktop program for writing, publishing, and managing books—including erotica—​with full respect/consent, transparency, auditability, and cutting-edge AI automation.
+Book Publish Forge is a Linux desktop application for writing, reviewing and preparing manuscripts for publication. The Tkinter editor supports local AI tools and includes content classification, consent and export controls.
 
 ## Features
 
