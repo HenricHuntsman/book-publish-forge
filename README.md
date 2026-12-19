@@ -5,10 +5,10 @@ Book Publish Forge is a Linux desktop application for writing, reviewing and pre
 ## Features
 
 - **Instant mode detection** (normal/erotic) on import
-- **Naughty/non-naughty conversion** and merge
+- **Editing and merging** across general and adult manuscript versions
 - **Ethics, audit, and consent panels built in**
 - **Export with badges** for compliance, region, and content
-- **Admin and user empowerment tools**
+- **Administration and user controls**
 - **Works offline with local AI integrations**
 - **Local LLM + image generator integration (Ollama + Stable Diffusion WebUI compatible)**
 
